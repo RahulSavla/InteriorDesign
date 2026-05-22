@@ -1011,7 +1011,11 @@ input:focus, select:focus, textarea:focus {
 }
 
 @media (max-width: 768px) {
-    .hero-title { font-size: 3rem; }
+    .section-title { font-size: 2.2rem; }
+    .hero-title { font-size: 2.8rem; }
+    .hero-text { font-size: 1.1rem; }
+    .hero-buttons { flex-direction: column; width: 100%; gap: 1rem; }
+    .hero-buttons .btn { width: 100%; text-align: center; }
     
     .nav-links {
         display: flex;
@@ -1049,37 +1053,50 @@ input:focus, select:focus, textarea:focus {
     }
     
     .section-padding { padding: 4rem 0; }
-    .about-grid { grid-template-columns: 1fr; gap: 2rem; }
-    .about-image { margin-bottom: 1.5rem; }
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
+    .about-image { margin-bottom: 2rem; }
+    .about-features li { justify-content: center; }
+    .founder-info { justify-content: center; }
+    
+    /* Convert 2-columns to 1-column early to prevent squishing */
+    .trust-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .services-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .why-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .timeline { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
+    .timeline-item { padding-top: 0; display: flex; flex-direction: column; align-items: center; }
+    .timeline-dot { margin: 0 auto 1rem auto; }
     
     .portfolio-grid { grid-template-columns: 1fr; }
     
-    .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .contact-grid { grid-template-columns: 1fr; gap: 3rem; text-align: center; }
+    .info-items { display: flex; flex-direction: column; align-items: center; }
+    .info-item { flex-direction: column; gap: 0.5rem; align-items: center; text-align: center; }
     
-    .footer-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .footer-grid { grid-template-columns: 1fr; gap: 3rem; text-align: center; }
+    .social-links { justify-content: center; }
     .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
     
-    .form-row { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; gap: 1.5rem; }
     .whatsapp-float { bottom: 20px; right: 20px; width: 50px; height: 50px; font-size: 25px; }
     
     .testimonial-card { padding: 2.5rem 1.5rem; }
-    .glass-form { padding: 2rem 1.5rem; }
+    .glass-form { padding: 2.5rem 1.5rem; }
+    
+    .ba-image-before { border-right-width: 2px; }
+    .ba-arrows { width: 30px; height: 30px; font-size: 0.8rem; }
+    .ba-label { padding: 3px 10px; font-size: 0.7rem; top: 10px; }
 }
 
 @media (max-width: 480px) {
     .section-padding { padding: 3rem 0; }
-    .section-title { font-size: 2rem; }
+    .section-title { font-size: 1.8rem; }
     .hero-title { font-size: 2.2rem; }
     .hero-text { font-size: 1rem; }
-    .hero-buttons { flex-direction: column; width: 100%; }
-    .hero-buttons .btn { width: 100%; text-align: center; }
-    
-    .trust-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-    .services-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-    .why-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-    .timeline { grid-template-columns: 1fr; gap: 1.5rem; }
     
     .about-image img { box-shadow: 10px 10px 0 var(--clr-sand); }
-    .experience-badge { padding: 1.5rem; bottom: -15px; right: -15px; }
-    .experience-badge span { font-size: 2rem; }
+    .experience-badge { padding: 1.2rem; bottom: -10px; right: -10px; }
+    .experience-badge span { font-size: 1.8rem; }
+    
+    .portfolio-filters { flex-wrap: wrap; gap: 1rem; }
+    .filter-btn { font-size: 0.85rem; }
 }
