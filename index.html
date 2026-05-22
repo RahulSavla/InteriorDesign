@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurevia Interiors - Bespoke residential and commercial interior design crafted for modern living.">
+    <title>Aurevia Interiors | Premium Luxury Interior Design</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "InteriorDesignBusiness",
+      "name": "Aurevia Interiors",
+      "image": "assets/hero_bg.png",
+      "@id": "",
+      "url": "https://aureviainteriors.com",
+      "telephone": "+919876543210",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Luxury Avenue",
+        "addressLocality": "Mumbai",
+        "postalCode": "400001",
+        "addressCountry": "IN"
+      },
+      "priceRange": "$$$$"
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#">AUREVIA</a>
+            </div>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#process">Process</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-outline">Book Consultation</a>
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container reveal-up">
+            <p class="hero-subtitle">Bespoke Interior Design</p>
+            <h1 class="hero-title">Transform Your Space Into Timeless Luxury</h1>
+            <p class="hero-text">Bespoke residential and commercial interior design crafted for modern living.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Book Free Consultation</a>
+                <a href="#portfolio" class="btn btn-secondary">View Our Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="trust-indicators">
+        <div class="container trust-grid">
+            <div class="trust-item reveal-up">
+                <h3 class="counter" data-target="150">0</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="trust-item reveal-up" style="transition-delay: 0.1s;">
+                <h3 class="counter" data-target="10">0</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="trust-item reveal-up" style="transition-delay: 0.2s;">
+                <h3 class="counter" data-target="98">0</h3>
+                <p>Client Satisfaction</p>
+            </div>
+            <div class="trust-item reveal-up" style="transition-delay: 0.3s;">
+                <h3><i class="fas fa-award"></i></h3>
+                <p>Featured in premium design magazines</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container about-grid">
+            <div class="about-image reveal-left">
+                <img src="assets/office_service.png" alt="Aurevia Interiors Design Philosophy" loading="lazy">
+                <div class="experience-badge">
+                    <span>10+</span> Years of Excellence
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <span class="section-subtitle">Our Story</span>
+                <h2 class="section-title">Elevating Spaces, Inspiring Lives</h2>
+                <p>At Aurevia Interiors, we believe that luxury is not just an aesthetic; it is an experience. Founded with a vision to redefine modern living, we blend sophisticated design with unparalleled functionality.</p>
+                <p>Our design philosophy centers around personalization, premium craftsmanship, and attention to detail. Every project we undertake is a bespoke creation tailored to the unique lifestyle and aspirations of our clients.</p>
+                <ul class="about-features">
+                    <li><i class="fas fa-check"></i> Uncompromising Quality & Materials</li>
+                    <li><i class="fas fa-check"></i> Bespoke Furniture & Artifacts</li>
+                    <li><i class="fas fa-check"></i> Seamless Project Management</li>
+                </ul>
+                <div class="founder-info">
+                    <div class="founder-avatar"><img src="assets/testimonial_1.png" alt="Founder"></div>
+                    <div>
+                        <h4>Alexander Vance</h4>
+                        <p>Principal Designer & Founder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding bg-light" id="services">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">What We Do</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <p>Comprehensive interior solutions tailored for discerning clients.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img">
+                        <img src="assets/living_service.png" alt="Residential Interior Design" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <i class="fas fa-home service-icon"></i>
+                        <h3>Residential Interiors</h3>
+                        <p>Luxurious, personalized home environments that reflect your unique taste.</p>
+                    </div>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="service-img">
+                        <img src="assets/kitchen_service.png" alt="Modular Kitchen Design" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <i class="fas fa-utensils service-icon"></i>
+                        <h3>Modular Kitchens</h3>
+                        <p>State-of-the-art kitchen spaces combining ergonomics with elegant aesthetics.</p>
+                    </div>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="service-img">
+                        <img src="assets/bedroom_service.png" alt="Bedroom Interiors" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <i class="fas fa-bed service-icon"></i>
+                        <h3>Bedroom Interiors</h3>
+                        <p>Bespoke master suites designed for ultimate comfort and tranquility.</p>
+                    </div>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="service-img">
+                        <img src="assets/office_service.png" alt="Office Interior Design" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <i class="fas fa-building service-icon"></i>
+                        <h3>Commercial Spaces</h3>
+                        <p>Inspiring office designs that boost productivity and reflect your brand ethos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section-padding" id="portfolio">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            
+            <div class="portfolio-filters reveal-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="villas">Luxury Villas</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item villas reveal-up">
+                    <img src="assets/portfolio_1.png" alt="Luxury Villa" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>The Sovereign Villa</h3>
+                            <p>Luxury Villas</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item commercial reveal-up" style="transition-delay: 0.1s;">
+                    <img src="assets/portfolio_2.png" alt="Commercial Office" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Apex Corporate Hub</h3>
+                            <p>Commercial</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item residential reveal-up" style="transition-delay: 0.2s;">
+                    <img src="assets/living_service.png" alt="Modern Apartment" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Azure Residences</h3>
+                            <p>Residential</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item residential reveal-up">
+                    <img src="assets/bedroom_service.png" alt="Master Bedroom" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>The Serene Suite</h3>
+                            <p>Residential</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before / After Showcase -->
+    <section class="before-after section-padding bg-dark text-light">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle">Transformations</span>
+            <h2 class="section-title">See The Difference</h2>
+            <p style="margin-bottom: 3rem; color: #ccc;">Drag the slider to see the magic of Aurevia Interiors.</p>
+            
+            <div class="ba-slider-container">
+                <div class="ba-slider">
+                    <div class="ba-image ba-image-after">
+                        <img src="assets/after_image.png" alt="After Renovation" loading="lazy">
+                        <span class="ba-label">AFTER</span>
+                    </div>
+                    <div class="ba-image ba-image-before">
+                        <img src="assets/before_image.png" alt="Before Renovation" loading="lazy">
+                        <span class="ba-label">BEFORE</span>
+                    </div>
+                    <div class="ba-handle">
+                        <div class="ba-arrows">
+                            <i class="fas fa-caret-left"></i>
+                            <i class="fas fa-caret-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <h2 class="section-title">The Aurevia Advantage</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-item reveal-up">
+                    <i class="fas fa-paint-brush"></i>
+                    <h4>Personalized Design</h4>
+                    <p>Spaces tailored to your distinct aesthetic.</p>
+                </div>
+                <div class="why-item reveal-up" style="transition-delay: 0.1s;">
+                    <i class="fas fa-hard-hat"></i>
+                    <h4>End-to-End Execution</h4>
+                    <p>From concept to handover, we manage it all.</p>
+                </div>
+                <div class="why-item reveal-up" style="transition-delay: 0.2s;">
+                    <i class="fas fa-gem"></i>
+                    <h4>Premium Materials</h4>
+                    <p>Sourcing only the finest global materials.</p>
+                </div>
+                <div class="why-item reveal-up" style="transition-delay: 0.3s;">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <h4>Transparent Pricing</h4>
+                    <p>No hidden costs, complete clarity.</p>
+                </div>
+                <div class="why-item reveal-up" style="transition-delay: 0.4s;">
+                    <i class="fas fa-user-tie"></i>
+                    <h4>Dedicated Manager</h4>
+                    <p>Single point of contact for a hassle-free experience.</p>
+                </div>
+                <div class="why-item reveal-up" style="transition-delay: 0.5s;">
+                    <i class="fas fa-clock"></i>
+                    <h4>On-Time Delivery</h4>
+                    <p>Strict adherence to project timelines.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Process -->
+    <section class="process section-padding bg-light" id="process">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">How We Work</span>
+                <h2 class="section-title">Our Seamless Process</h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot">1</div>
+                    <div class="timeline-content">
+                        <h3>Discovery Call</h3>
+                        <p>Understanding your vision, lifestyle, and requirements.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot">2</div>
+                    <div class="timeline-content">
+                        <h3>Site Assessment</h3>
+                        <p>Detailed measurement and technical feasibility check.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot">3</div>
+                    <div class="timeline-content">
+                        <h3>Concept & Mood Board</h3>
+                        <p>Curating themes, textures, and color palettes.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot">4</div>
+                    <div class="timeline-content">
+                        <h3>3D Visualization</h3>
+                        <p>Photorealistic renders so you can see your future space.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot">5</div>
+                    <div class="timeline-content">
+                        <h3>Execution</h3>
+                        <p>Precision crafting and installation by master artisans.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot">6</div>
+                    <div class="timeline-content">
+                        <h3>Final Handover</h3>
+                        <p>Welcome to your newly transformed luxury space.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle">Client Stories</span>
+            <h2 class="section-title">What Our Clients Say</h2>
+            
+            <div class="testimonial-carousel">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Aurevia transformed our penthouse into a masterpiece. Their attention to detail, premium material selection, and flawless execution is unmatched in the industry."</p>
+                    <div class="client-info">
+                        <img src="assets/testimonial_1.png" alt="Rajiv M.">
+                        <div>
+                            <h4>Rajiv M.</h4>
+                            <p>Penthouse Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section-padding bg-light" id="faq">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-accordion reveal-up">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How much does luxury interior design cost?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Costs vary significantly based on project scope, materials, and customization. We provide a detailed, transparent estimate after our initial site assessment and concept finalization.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How long does a project take?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A typical residential project takes between 3 to 6 months from concept to handover, depending on complexity and imported material lead times.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you handle turnkey projects?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we specialize in end-to-end turnkey solutions, meaning we handle everything from civil changes and plumbing to final decor styling.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Can I get 3D designs first?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. Photorealistic 3D visualization is a core part of our Step 4 design process, ensuring you approve every detail before execution begins.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Ready to Transform Your Space?</h2>
+                    <p>Visit our design studio or reach out to us to schedule your complimentary consultation.</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Our Studio</h4>
+                                <p>123 Luxury Avenue, Design District, Mumbai 400001</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@aureviainteriors.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form reveal-right">
+                    <form id="bookingForm" class="glass-form" action="https://formsubmit.co/16rah7@gmail.com" method="POST">
+                        <h3>Schedule Free Consultation</h3>
+                        
+                        <!-- Formsubmit Configuration -->
+                        <input type="hidden" name="_subject" value="New Consultation Request - Aurevia Interiors!">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        
+                        <div class="form-group">
+                            <input type="text" id="name" name="Full Name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="Phone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Email Address" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select id="property" name="Property Type" required>
+                                    <option value="" disabled selected>Property Type</option>
+                                    <option value="apartment">Apartment</option>
+                                    <option value="villa">Villa</option>
+                                    <option value="office">Office/Commercial</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <select id="budget" name="Project Budget" required>
+                                    <option value="" disabled selected>Project Budget</option>
+                                    <option value="20L-50L">₹20L - ₹50L</option>
+                                    <option value="50L-1Cr">₹50L - ₹1Cr</option>
+                                    <option value="1Cr+">₹1Cr+</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="Message" rows="4" placeholder="Briefly describe your project requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Schedule My Free Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>AUREVIA</h2>
+                    <p>Bespoke interior design crafted for modern living. Elevating spaces with unparalleled luxury and craftsmanship since 2014.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-houzz"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Residential Design</a></li>
+                        <li><a href="#">Commercial Spaces</a></li>
+                        <li><a href="#">Modular Kitchens</a></li>
+                        <li><a href="#">Turnkey Solutions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aurevia Interiors. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
